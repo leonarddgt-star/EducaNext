@@ -1,0 +1,250 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #2563eb;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #64748b;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #2563eb;
+}
+
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: #0f172a;
+}
+
+.btn-main {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 15px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 25px;
+    transition: background 0.3s;
+}
+
+.btn-main:hover {
+    background: #1d4ed8;
+}
+
+
+.container {
+    padding: 80px 8%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.2rem;
+    color: #0f172a;
+}
+
+.courses-grid {
+    display: flex;
+    flex-wrap: wrap;
+    
+    justify-content: center;
+    gap: 30px;
+}
+
+
+.course-card {
+    background: white;
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+
+.course-image {
+    height: 180px;
+    background-color: #ffffff;
+    background-size: cover;
+    
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.img-java {
+    background-image: url("./imagens/java.jpeg");
+}
+
+.img-python {
+    background-image: url("./imagens/python.jpeg");
+}
+
+.img-desarrollo {
+    background-image: url("./imagens/desarrollo.jpeg");
+}
+
+.img-excel {
+    background-image: url("./imagens/excel.jpeg");
+}
+
+.img-ingles {
+    background-image: url("./imagens/ingles.jpeg");
+}
+
+
+.course-content {
+    padding: 25px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.course-content h3 {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+.course-info {
+    margin: 15px 0;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+.price {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #2563eb;
+    margin-top: 5px;
+}
+
+.btn-card {
+    background: #f1f5f9;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: auto;
+    
+    transition: background 0.3s;
+}
+
+.btn-card:hover {
+    background: #e2e8f0;
+}
+
+
+.registration-section {
+    padding: 100px 20px;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+}
+
+.reg-container {
+    max-width: 450px;
+    width: 100%;
+    text-align: center;
+    padding: 40px;
+    border-radius: 20px;
+    background: #f8fafc;
+}
+
+.reg-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.reg-form input {
+    padding: 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    outline-color: #2563eb;
+    font-size: 1rem;
+}
+
+.btn-reg {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+.btn-reg:hover {
+    background: #1d4ed8;
+}
+
+
+footer {
+    text-align: center;
+    padding: 50px;
+    background: #0f172a;
+    color: #94a3b8;
+}
+
+
